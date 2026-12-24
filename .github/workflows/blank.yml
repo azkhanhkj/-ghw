@@ -5,7 +5,7 @@ on:
 
 jobs:
   build:
-    runs-on: windows-2019
+    runs-on: windows-latest
       - name: Tai va cai dat ngrok
         run: |
           choco install ngrok -y
